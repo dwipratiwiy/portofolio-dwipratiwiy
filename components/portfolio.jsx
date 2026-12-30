@@ -250,7 +250,7 @@ export default function Portfolio() {
             <a className="button button-primary" href="#projects">Explore my work <ArrowUpRight size={16}/></a>
             <a
   className="button button-ghost"
-  href="/cv.pdf"
+  href="/dwi_pratiwi_aprilya_cv.pdf"
   download="CV-Dwi-Pratiwi-Aprilya-Wahid.pdf"
 >
   Download CV <Download size={16} />
